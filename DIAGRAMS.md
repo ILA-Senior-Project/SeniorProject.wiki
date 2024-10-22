@@ -1,11 +1,11 @@
 ***
-Class Diagrams
+## Class Diagrams
 ***
-Use Case Diagrams
+## Use Case Diagrams
 ***
-Sequence Diagrams
+## Sequence Diagrams
 ***
-Activity Diagrams
+## Activity Diagrams
 ***
-High-Level Component Diagrams
+## High-Level Component Diagrams
 ***
