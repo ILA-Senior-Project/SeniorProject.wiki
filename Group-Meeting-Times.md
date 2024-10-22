@@ -26,7 +26,7 @@
 
 ***
 ## | Meeting 2 | 09/24/24 / 09/26/24 |
-### Meeting with Gudla
+### Meeting with Gudla 
 * Talked about our client meeting
 * Use of a template UI design to present to the client
 * Talked about the SRS Document 
@@ -35,3 +35,8 @@
 * We talked about what different requirements we needed for the website
 * Worked through some functions to get on the same page about the project
 * Sent over some more questions to our client that we still need answered
+
+***
+## | Meeting 3 | 10/22/24 |
+### Meeting with Gudla
+* 
