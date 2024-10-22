@@ -25,7 +25,7 @@
 * Possible accounts for Student/Teacher discussed.
 
 ***
-## | Week 2 | 09/24/24 & 09/26/24 |
+## | Week 2 | 09/24/24 / 09/26/24 |
 ### Meeting with Gudla
 * Talked about our client meeting
 * Use of a template UI design to present to the client
