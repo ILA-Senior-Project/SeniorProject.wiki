@@ -1,7 +1,7 @@
 
 ***
 
-## | Week 1 | 09/12/24 |
+## | Meeting 1 | 09/12/24 |
 ###  Meeting with Client
 * Came up with a general idea on what the project will look like
 * Talked about realistic scope of what we can deliver at the end of the semester
@@ -25,7 +25,7 @@
 * Possible accounts for Student/Teacher discussed.
 
 ***
-## | Week 2 | 09/24/24 / 09/26/24 |
+## | Meeting 2 | 09/24/24 / 09/26/24 |
 ### Meeting with Gudla
 * Talked about our client meeting
 * Use of a template UI design to present to the client
