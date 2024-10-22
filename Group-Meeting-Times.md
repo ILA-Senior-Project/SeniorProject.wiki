@@ -1,0 +1,37 @@
+
+***
+
+## | Week 1 | 09/12/24 |
+###  Meeting with Client
+* Came up with a general idea on what the project will look like
+* Talked about realistic scope of what we can deliver at the end of the semester
+    * 3rd grade practice test for MAAP-A
+    * 4th & 5th grade (maybe)
+* Some functions…
+    * Text to speech/ voiceovers
+    * Accounts for students to keep track of their score (maybe)
+    * Checking off wrong answers
+    * Accurate scoring for questions
+    * Drag and drop / clicking a picture
+* 3rd Grade
+    * Story comprehension
+    * Math
+* 4th Grade
+    * Fill in the blank
+    * Sequence comprehension
+* 5th Grade
+    * ..
+* Talked about maybe keeping the look of the website to as close to the testing material as possible
+* Possible accounts for Student/Teacher discussed.
+
+***
+## | Week 2 | 09/24/24 & 09/26/24 |
+### Meeting with Gudla
+* Talked about our client meeting
+* Use of a template UI design to present to the client
+* Talked about the SRS Document 
+### Group Meeting
+* Worked through the SRS Document
+* We talked about what different requirements we needed for the website
+* Worked through some functions to get on the same page about the project
+* Sent over some more questions to our client that we still need answered
