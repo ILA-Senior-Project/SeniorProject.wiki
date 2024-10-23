@@ -39,4 +39,6 @@
 ***
 ## | Meeting 3 | 10/22/24 |
 ### Meeting with Gudla
-* 
+* Checked to make sure everything was still running smoothly
+* Get started with Figma diagrams to confirm we are all on the same page before starting to program
+* Divide the diagrams to have them done by this Saturday
