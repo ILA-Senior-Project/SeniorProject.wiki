@@ -37,8 +37,11 @@
 * Sent over some more questions to our client that we still need answered
 
 ***
-## | Meeting 3 | 10/22/24 |
+## | Meeting 3 | 10/22/24 / 10/24/24 |
 ### Meeting with Gudla
 * Checked to make sure everything was still running smoothly
 * Get started with Figma diagrams to confirm we are all on the same page before starting to program
 * Divide the diagrams to have them done by this Saturday
+### Group Meeting
+* Divided up the diagrams to finish
+* Talked about general concepts and coming up with a timeline to start certain tasks.
