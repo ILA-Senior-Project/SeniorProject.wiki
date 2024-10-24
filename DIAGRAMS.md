@@ -9,3 +9,5 @@
 ***
 ## High-Level Component Diagrams
 ***
+## Database Diagram
+![image](https://github.com/user-attachments/assets/1dd568bd-9030-4656-ac50-ca2682b979f3)
