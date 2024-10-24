@@ -2,7 +2,6 @@
 ## Class Diagrams
 ***
 ## Use Case Diagrams
-![]("..\Downloads\Diagrams Senior Project.png")
 ***
 ## Sequence Diagrams
 ***
