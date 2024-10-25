@@ -2,6 +2,7 @@
 ## Class Diagrams
 ***
 ## Use Case Diagrams
+[![](UsecaseDiagram.png)](https://github.com/ZekePulido/SeniorProject/)
 ***
 ## Sequence Diagrams
 ***
