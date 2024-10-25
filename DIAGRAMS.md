@@ -7,6 +7,7 @@
 ## Sequence Diagrams
 ***
 ## Activity Diagrams
+![image](https://github.com/ZekePulido/SeniorProject/blob/master/Diagrams/ActivityDiagram.png)
 ***
 ## High-Level Component Diagrams
 ***
