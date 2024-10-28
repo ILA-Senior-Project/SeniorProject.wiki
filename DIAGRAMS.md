@@ -6,6 +6,7 @@
 ![image](https://github.com/ZekePulido/SeniorProject/blob/master/Diagrams/UseCaseDiagram.png)
 ***
 ## Sequence Diagrams
+![image](https://github.com/user-attachments/assets/f3659138-23ce-40fe-8d4b-d914de5bbfae)
 ***
 ## Activity Diagrams
 ![image](https://github.com/ZekePulido/SeniorProject/blob/master/Diagrams/ActivityDiagram.png)
