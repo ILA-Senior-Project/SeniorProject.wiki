@@ -45,3 +45,10 @@
 ### Group Meeting
 * Divided up the diagrams to finish
 * Talked about general concepts and coming up with a timeline to start certain tasks.
+
+***
+## | Meeting 4 | 10/29/24 |
+### Meeting with Gudla
+* Talked about scope of the project
+* We needed to set up a couple of features by the end of the semester
+* Talked about setting up database and general framework for the app
