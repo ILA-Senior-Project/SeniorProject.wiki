@@ -1,6 +1,4 @@
 
-***
-
 ## | Meeting 1 | 09/12/24 |
 ###  Meeting with Client
 * Came up with a general idea on what the project will look like
