@@ -50,3 +50,11 @@
 * Talked about scope of the project
 * We needed to set up a couple of features by the end of the semester
 * Talked about setting up database and general framework for the app
+
+***
+## | Metting 5 | 11/12/24 |
+### Meeting with Gudla
+* Talked about semester plans
+* We need to set up the front end for the application and finish up the UI
+### Group Meeting
+* Distributed work out between members
