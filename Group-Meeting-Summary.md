@@ -58,3 +58,4 @@
 * We need to set up the front end for the application and finish up the UI
 ### Group Meeting
 * Distributed work out between members
+***
