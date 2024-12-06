@@ -52,10 +52,19 @@
 * Talked about setting up database and general framework for the app
 
 ***
-## | Metting 5 | 11/12/24 |
+## | Meeting 5 | 11/12/24 |
 ### Meeting with Gudla
 * Talked about semester plans
 * We need to set up the front end for the application and finish up the UI
 ### Group Meeting
 * Distributed work out between members
+
 ***
+## | Meeting 5 | 12/3/24 |
+### Group Meeting
+* Worked together to get all the tasks we have for the end of the semester
+* Working on a presentation slideshow
+* Got Jira working for the team 
+* Added tasks to Jira
+* Working on getting an environment working to start the next of the semester
+* Talked about working over the winter break
