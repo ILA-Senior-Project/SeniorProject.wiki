@@ -60,7 +60,7 @@
 * Distributed work out between members
 
 ***
-## | Meeting 5 | 12/3/24 |
+## | Meeting 6 | 12/3/24 |
 ### Group Meeting
 * Worked together to get all the tasks we have for the end of the semester
 * Working on a presentation slideshow
