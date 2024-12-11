@@ -68,3 +68,20 @@
 * Added tasks to Jira
 * Working on getting an environment working to start the next of the semester
 * Talked about working over the winter break
+
+***
+## | Meeting 8 | 12/9/24 |
+### Group Meeting
+* Talked about how to present everything we want to present
+* Compiled a slideshow for the presentation
+
+*** 
+## | Meeting 9 | 12/11/24 |
+### Client Meeting
+* Went through the slideshow to show our client the mock-up design of the application 
+* Things to have added
+    * Add a confirmation after they get an answer correct (something like Thank you for your answer), maybe add in the mascot with a text box to read the questions.
+    * On score screen add the total points possible, so 16 out of 20 points, so we can give them an idea of how well they did.
+    * Make the teacher code not capital letter dependent
+    * Maybe add some animation to the frog or other characters, just to spice it up and make it more interactive
+    * We can send her powerpoints or pictures with questions about changes that need to be made
