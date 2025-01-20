@@ -88,7 +88,6 @@
 
 *** 
 # Senior Project 2
-***
 ## | Meeting 10 | 1/19/25 |
 ### Group Meeting
 * Talked about what we need to work on for this first sprint
