@@ -1,4 +1,4 @@
-
+# Senior Project 1
 ## | Meeting 1 | 09/12/24 |
 ###  Meeting with Client
 * Came up with a general idea on what the project will look like
@@ -87,6 +87,8 @@
     * We can send her powerpoints or pictures with questions about changes that need to be made
 
 *** 
+# Senior Project 2
+***
 ## | Meeting 10 | 1/19/25 |
 ### Group Meeting
 * Talked about what we need to work on for this first sprint
