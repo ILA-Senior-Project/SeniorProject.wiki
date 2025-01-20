@@ -92,3 +92,4 @@
 * Talked about what we need to work on for this first sprint
 * Want to get all the front end pages by Jan 29 2025 to finish sprint 1
 * Start working on the backend towards the end of the sprint 1
+* Assigned different front end pages to work on
