@@ -85,3 +85,10 @@
     * Make the teacher code not capital letter dependent
     * Maybe add some animation to the frog or other characters, just to spice it up and make it more interactive
     * We can send her powerpoints or pictures with questions about changes that need to be made
+
+*** 
+## | Meeting 10 | 1/19/25 |
+### Group Meeting
+* Talked about what we need to work on for this first sprint
+* Want to get all the front end pages by Jan 29 2025 to finish sprint 1
+* Start working on the backend towards the end of the sprint 1
