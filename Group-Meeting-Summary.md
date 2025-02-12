@@ -94,3 +94,9 @@
 * Want to get all the front end pages by Jan 29 2025 to finish sprint 1
 * Start working on the backend towards the end of the sprint 1
 * Assigned different front end pages to work on
+
+## | Meeting 11 | 2/4/25 |
+### Group Meeting
+* Talked about the plans for sprint 2 and every sprint afterwards
+* Came up with clear goals for every sprint to be able to finish this project by the end of the semester
+* Made assignments for who is doing what in the sprints
